@@ -32,7 +32,7 @@ visualization, and pipeline orchestration.
 **Subtitle:** A Comparative Analysis of Classroom Laptop
 Use and Nonacademic Smartphone Activity
 
-**Academic Origin:** MA235 Final Research Project — Fall 2026
+**Academic Origin:** MA235 Final Research Project (Fall 2026)
 
 **Institution:** Monroe University
 

@@ -1,0 +1,62 @@
+# ==========================================
+# Digital Behavior Analytics
+# Git Version Control Exclusions
+# ==========================================
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Python testing and build artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Private original survey data
+data/raw/*
+!data/raw/.gitkeep
+
+# Private participant-level processed data
+data/processed/*
+!data/processed/.gitkeep
+
+# Research outputs pending publication review
+reports/*.csv
+visualizations/*.png
+
+# Private research documents
+docs/private/
+
+# Microsoft Office temporary files
+~$*

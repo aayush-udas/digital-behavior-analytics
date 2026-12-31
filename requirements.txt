@@ -1,0 +1,11 @@
+# Python 3.10.11
+# Data processing
+pandas==2.3.3
+numpy==2.2.6
+
+# Statistical analysis
+scipy==1.15.3
+
+# Data visualization
+matplotlib==3.10.9
+seaborn==0.13.2
